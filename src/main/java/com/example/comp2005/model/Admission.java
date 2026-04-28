@@ -7,7 +7,6 @@ public class Admission {
     public String admissionDate;
     public String dischargeDate;
 
-    // ✅ REQUIRED for Jackson
     public Admission() {
     }
 
