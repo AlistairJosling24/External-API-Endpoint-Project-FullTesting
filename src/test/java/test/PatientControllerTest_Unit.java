@@ -111,10 +111,10 @@ public class PatientControllerTest_Unit {
         List<Patient> patients = List.of(p);
 
         List<Admission> admissions = List.of(new Admission(
-                2, 1, "2026-04-20T22:14:00", null));
+                2, 1, "2026-04-30T22:14:00", null));
 
         List<RoomAllocations> allocations = List.of(
-                new RoomAllocations(1, 2, 3, "2026-04-20T22:14:00", null)
+                new RoomAllocations(1, 2, 3, "2026-04-30T22:14:00", null)
         );
 
         PatientService controller = new PatientService(null);

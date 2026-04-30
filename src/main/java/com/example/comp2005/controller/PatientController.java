@@ -18,19 +18,18 @@ public class PatientController {
 
     ////////////////////////////////////////////// F1 ////////////////////////////////////////////
     @GetMapping("/patient-rooms")
-    public ResponseEntity<List<Integer>> getRoomsByPatient(@RequestParam int patientId) {
+    public ResponseEntity<List<Integer>> getRoomsByPatient(@RequestParam("patientId") int patientId) {
         try {
             return ResponseEntity.ok(service.getRoomsByPatient(patientId));
         } catch (Exception e) {
             return ResponseEntity.status(500).body(List.of());
         }
     }
-
     ///////////////////////////////////////////// F2 //////////////////////////////////////////////
     @GetMapping("/room")
-    public ResponseEntity<List<String>> getRoomByPatient(@RequestParam int RoomID) {
+    public ResponseEntity<List<String>> getRoomByPatient(@RequestParam("RoomID") int roomID) {
         try {
-            return ResponseEntity.ok(service.getPatientsInRoom(RoomID));
+            return ResponseEntity.ok(service.getPatientsInRoom(roomID));
         } catch (Exception e) {
             return ResponseEntity.status(500).build();
         }
