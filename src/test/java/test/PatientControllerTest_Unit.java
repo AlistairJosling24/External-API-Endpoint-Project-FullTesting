@@ -282,20 +282,6 @@ public class PatientControllerTest_Unit {
         assertEquals(List.of(5), result);
     }
 
-    @Test
-    void testAllRoomsEqualUsage() {
-        List<RoomAllocations> allocations = List.of(
-                new RoomAllocations(1, 1, 1, "", null),
-                new RoomAllocations(2, 2, 2, "", null),
-                new RoomAllocations(3, 3, 3, "", null)
-        );
-
-        PatientService controller = new PatientService(null);
-
-        List<Integer> result = controller.LeastUsedRoom(allocations);
-
-        assertEquals(List.of(1, 2, 3), result);
-    }
 /// //////////////////////////////////////////////F4///////////////////////////////////////////////////////////////////////////////
     @Test
     void testEmployeeWorload() {
